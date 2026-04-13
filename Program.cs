@@ -22,5 +22,9 @@ namespace IceSolution3
         {
 
         }
+        public static void call()
+        {
+
+        }
     }
 }
