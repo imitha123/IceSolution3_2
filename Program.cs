@@ -18,5 +18,9 @@ namespace IceSolution3
             User_Voice myVoice = new User_Voice();
             myVoice.myVoice();
         }
+        public static void use()
+        {
+
+        }
     }
 }
